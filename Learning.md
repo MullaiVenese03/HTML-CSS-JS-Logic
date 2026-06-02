@@ -7,7 +7,3 @@ If you want no media queries, then:
 - Spacing → clamp()
 
 Anything else = partial responsiveness at best.
-
-- - - 
-
-  
